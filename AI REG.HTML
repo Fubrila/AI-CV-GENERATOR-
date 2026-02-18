@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transcript2CV - Register</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="auth-container">
+            <!-- Left Side - Branding -->
+            <div class="auth-left">
+                <div class="brand">
+                    <div class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>CV</span>
+                    </div>
+                    <h1>Transcript2CV</h1>
+                    <p class="tagline">Create Your Professional CV in Minutes</p>
+                </div>
+                
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-magic"></i>
+                        <div>
+                            <h3>Smart CV Generation</h3>
+                            <p>AI analyzes your academic records</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <div>
+                            <h3>Secure & Private</h3>
+                            <p>Your data is protected and encrypted</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-download"></i>
+                        <div>
+                            <h3>Multiple Formats</h3>
+                            <p>Download as PDF, Word, or HTML</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Side - Registration Form -->
+            <div class="auth-right">
+                <div class="auth-form-container">
+                    <h2>Create Account</h2>
+                    <p class="form-subtitle">Start generating AI-powered CVs</p>
+                    
+                    <form id="registerForm" class="auth-form">
+                        <div class="form-group">
+                            <label for="fullName">
+                                <i class="fas fa-user"></i> Full Name
+                            </label>
+                            <input type="text" id="fullName" name="fullName" placeholder="John Doe" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="regEmail">
+                                <i class="fas fa-envelope"></i> Email Address
+                            </label>
+                            <input type="email" id="regEmail" name="email" placeholder="you@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="regPassword">
+                                <i class="fas fa-lock"></i> Password
+                            </label>
+                            <input type="password" id="regPassword" name="password" placeholder="••••••••" required>
+                            <div class="password-toggle">
+                                <i class="fas fa-eye" id="toggleRegPassword"></i>
+                            </div>
+                            <small class="password-hint">Must be at least 8 characters</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="confirmPassword">
+                                <i class="fas fa-lock"></i> Confirm Password
+                            </label>
+                            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="••••••••" required>
+                            <div class="password-toggle">
+                                <i class="fas fa-eye" id="toggleConfirmPassword"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox">
+                                <input type="checkbox" name="student" id="isStudent">
+                                <span>I am a student</span>
+                            </label>
+                        </div>
+                        
+                        <div class="terms">
+                            <label class="checkbox">
+                                <input type="checkbox" name="terms" required>
+                                <span>I agree to the <a href="#" class="terms-link">Terms of Service</a> and <a href="#" class="terms-link">Privacy Policy</a></span>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block" id="registerBtn">
+                            <span id="registerText">Create Account</span>
+                            <div class="spinner hidden" id="registerSpinner"></div>
+                        </button>
+                        
+                        <div class="auth-footer">
+                            Already have an account? 
+                            <a href="AI LOSIN.HTML" class="auth-link">Sign in here</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

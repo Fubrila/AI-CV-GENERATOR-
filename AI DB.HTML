@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Transcript2CV</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Professional Navigation Header -->
+    <header class="dashboard-header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Brand Logo -->
+                <div class="brand-section">
+                    <div class="logo-container">
+                        <div class="logo-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="logo-text">
+                            <h1>Transcript2CV</h1>
+                            <p class="tagline">AI-Powered Academic CV Generator</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Navigation -->
+                <nav class="main-nav">
+                    <ul class="nav-menu">
+                        <li class="nav-item active">
+                            <a href="dashboard.html" class="nav-link">
+                                <i class="fas fa-home"></i>
+                                <span>Dashboard</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="upload.html" class="nav-link">
+                                <i class="fas fa-magic"></i>
+                                <span>Create New</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#templates" class="nav-link">
+                                <i class="fas fa-palette"></i>
+                                <span>Templates</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#library" class="nav-link">
+                                <i class="fas fa-folder-open"></i>
+                                <span>My CVs</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#analytics" class="nav-link">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Analytics</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <!-- Action Buttons -->
+                <div class="action-buttons">
+                    <button class="btn btn-outline" onclick="window.location.href='upload.html'">
+                        <i class="fas fa-plus"></i> New CV
+                    </button>
+                    <button class="btn btn-primary" onclick="window.open('#premium', '_blank')">
+                        <i class="fas fa-crown"></i> Go Premium
+                    </button>
+                </div>
+
+                <!-- User Profile -->
+                <div class="user-section">
+                    <div class="user-profile">
+                        <div class="user-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=John" alt="User">
+                        </div>
+                        <div class="user-dropdown">
+                            <button class="dropdown-toggle">
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="dropdown-menu">
+                                <a href="#" class="dropdown-item">
+                                    <i class="fas fa-user"></i> Profile
+                                </a>
+                                <a href="#" class="dropdown-item">
+                                    <i class="fas fa-cog"></i> Settings
+                                </a>
+                                <a href="#" class="dropdown-item">
+                                    <i class="fas fa-question-circle"></i> Help
+                                </a>
+                                <div class="dropdown-divider"></div>
+                                <a href="index.html" class="dropdown-item logout">
+                                    <i class="fas fa-sign-out-alt"></i> Logout
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Dashboard Main Content -->
+    <main class="dashboard-main">
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="hero-section">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>Create a Professional CV in <span class="highlight">Minutes</span></h1>
+                        <p class="hero-subtitle">AI-powered analysis of your academic transcripts and certificates to generate winning CVs</p>
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <div>
+                                    <h3>10,000+</h3>
+                                    <p>CVs Created</p>
+                                </div>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h3>94%</h3>
+                                    <p>Time Saved</p>
+                                </div>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <div>
+                                    <h3>4.8/5</h3>
+                                    <p>User Rating</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="upload.html" class="btn btn-primary btn-xl">
+                            <i class="fas fa-rocket"></i> Start Creating Free CV
+                        </a>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="CV Preview">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Start Section -->
+            <section class="quick-start-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-bolt"></i> Quick Start</h2>
+                    <p>Get your CV ready in 3 easy steps</p>
+                </div>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <i class="fas fa-upload"></i>
+                            <h3>Upload Documents</h3>
+                            <p>Upload your academic transcripts, certificates, and other documents</p>
+                            <a href="upload.html" class="step-link">Start Uploading →</a>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <i class="fas fa-robot"></i>
+                            <h3>AI Analysis</h3>
+                            <p>Our AI analyzes your documents and extracts key skills & achievements</p>
+                            <span class="step-note">Automatic Process</span>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <i class="fas fa-file-download"></i>
+                            <h3>Download & Share</h3>
+                            <p>Download your professional CV in multiple formats and share instantly</p>
+                            <span class="step-note">PDF, Word, HTML</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recent CVs Section -->
+            <section class="recent-section">
+                <div class="section-header">
+                    <div>
+                        <h2><i class="fas fa-history"></i> Recent CVs</h2>
+                        <p>Your recently generated CVs</p>
+                    </div>
+                    <a href="#all-cvs" class="btn btn-outline">View All</a>
+                </div>
+                
+                <div class="cvs-grid">
+                    <div class="cv-card">
+                        <div class="cv-header">
+                            <div class="cv-template-badge modern">Modern</div>
+                            <div class="cv-actions">
+                                <button class="cv-action-btn"><i class="fas fa-ellipsis-v"></i></button>
+                            </div>
+                        </div>
+                        <div class="cv-preview">
+                            <div class="cv-preview-content">
+                                <h4>John Doe</h4>
+                                <p>Software Engineer</p>
+                                <div class="cv-stats">
+                                    <span><i class="fas fa-calendar"></i> 2 days ago</span>
+                                    <span><i class="fas fa-download"></i> 3 downloads</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="cv-footer">
+                            <button class="btn btn-sm btn-outline">
+                                <i class="fas fa-edit"></i> Edit
+                            </button>
+                            <button class="btn btn-sm btn-primary">
+                                <i class="fas fa-download"></i> Download
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="cv-card">
+                        <div class="cv-header">
+                            <div class="cv-template-badge classic">Classic</div>
+                            <div class="cv-actions">
+                                <button class="cv-action-btn"><i class="fas fa-ellipsis-v"></i></button>
+                            </div>
+                        </div>
+                        <div class="cv-preview">
+                            <div class="cv-preview-content">
+                                <h4>Sarah Johnson</h4>
+                                <p>Data Scientist</p>
+                                <div class="cv-stats">
+                                    <span><i class="fas fa-calendar"></i> 1 week ago</span>
+                                    <span><i class="fas fa-download"></i> 5 downloads</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="cv-footer">
+                            <button class="btn btn-sm btn-outline">
+                                <i class="fas fa-edit"></i> Edit
+                            </button>
+                            <button class="btn btn-sm btn-primary">
+                                <i class="fas fa-download"></i> Download
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="cv-card empty-state">
+                        <div class="empty-content">
+                            <i class="fas fa-file-import"></i>
+                            <h4>No CVs Yet</h4>
+                            <p>Create your first AI-powered CV</p>
+                            <a href="upload.html" class="btn btn-primary">
+                                <i class="fas fa-plus"></i> Create First CV
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Templates Gallery -->
+            <section class="templates-section">
+                <div class="section-header">
+                    <div>
+                        <h2><i class="fas fa-palette"></i> Professional Templates</h2>
+                        <p>Choose from our collection of ATS-friendly templates</p>
+                    </div>
+                    <a href="#all-templates" class="btn btn-outline">Browse All</a>
+                </div>
+                
+                <div class="templates-grid">
+                    <div class="template-card">
+                        <div class="template-preview modern-template"></div>
+                        <div class="template-info">
+                            <h4>Modern</h4>
+                            <p>Clean & contemporary design</p>
+                            <div class="template-tags">
+                                <span class="tag">ATS Friendly</span>
+                                <span class="tag">Popular</span>
+                            </div>
+                            <button class="btn btn-sm btn-primary">Use Template</button>
+                        </div>
+                    </div>
+                    
+                    <div class="template-card">
+                        <div class="template-preview classic-template"></div>
+                        <div class="template-info">
+                            <h4>Classic</h4>
+                            <p>Traditional professional style</p>
+                            <div class="template-tags">
+                                <span class="tag">Corporate</span>
+                                <span class="tag">Formal</span>
+                            </div>
+                            <button class="btn btn-sm btn-primary">Use Template</button>
+                        </div>
+                    </div>
+                    
+                    <div class="template-card">
+                        <div class="template-preview creative-template"></div>
+                        <div class="template-info">
+                            <h4>Creative</h4>
+                            <p>For design & creative roles</p>
+                            <div class="template-tags">
+                                <span class="tag">Creative</span>
+                                <span class="tag">Colorful</span>
+                            </div>
+                            <button class="btn btn-sm btn-primary">Use Template</button>
+                        </div>
+                    </div>
+                    
+                    <div class="template-card premium">
+                        <div class="premium-badge">
+                            <i class="fas fa-crown"></i> Premium
+                        </div>
+                        <div class="template-preview executive-template"></div>
+                        <div class="template-info">
+                            <h4>Executive</h4>
+                            <p>Premium executive design</p>
+                            <div class="template-tags">
+                                <span class="tag">Executive</span>
+                                <span class="tag">Premium</span>
+                            </div>
+                            <button class="btn btn-sm btn-primary">Upgrade to Use</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section class="features-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-star"></i> Why Choose Transcript2CV?</h2>
+                    <p>Powerful features to boost your career</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>AI-Powered Analysis</h3>
+                        <p>Smart extraction of skills from your academic documents</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>ATS Optimized</h3>
+                        <p>CVs optimized for Applicant Tracking Systems</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-magic"></i>
+                        </div>
+                        <h3>Smart Suggestions</h3>
+                        <p>AI suggestions for improving your CV content</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-download"></i>
+                        </div>
+                        <h3>Multiple Formats</h3>
+                        <p>Export as PDF, Word, HTML, or plain text</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Privacy First</h3>
+                        <p>Your documents are secure and private</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <h3>Auto Updates</h3>
+                        <p>Update CVs with new achievements automatically</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stats & Analytics -->
+            <section class="analytics-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-chart-line"></i> Your Progress</h2>
+                    <p>Track your CV creation journey</p>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>0</h3>
+                            <p>CVs Created</p>
+                        </div>
+                        <div class="stat-trend">
+                            <i class="fas fa-arrow-up"></i> Start creating!
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>0 hrs</h3>
+                            <p>Time Saved</p>
+                        </div>
+                        <div class="stat-trend">
+                            <i class="fas fa-clock"></i> Potential
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>0</h3>
+                            <p>Profile Views</p>
+                        </div>
+                        <div class="stat-trend">
+                            <i class="fas fa-users"></i> Share your CV
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>100%</h3>
+                            <p>Completion Rate</p>
+                        </div>
+                        <div class="stat-trend">
+                            <i class="fas fa-check"></i> Ready
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="progress-section">
+                    <h4>CV Completion Progress</h4>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 0%"></div>
+                    </div>
+                    <div class="progress-steps">
+                        <div class="progress-step">
+                            <i class="fas fa-user"></i>
+                            <span>Personal Info</span>
+                        </div>
+                        <div class="progress-step">
+                            <i class="fas fa-graduation-cap"></i>
+                            
+                            <span>Education</span>
+                        </div>
+                        <div class="progress-step">
+                            <i class="fas fa-briefcase"></i>
+                            <span>Experience</span>
+                        </div>
+                        <div class="progress-step">
+                            <i class="fas fa-tools"></i>
+                            <span>Skills</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Tips Section -->
+            <section class="tips-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-lightbulb"></i> Pro Tips for Better CVs</h2>
+                    <p>Expert advice to improve your CV</p>
+                </div>
+                
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h4>Target Your CV</h4>
+                        <p>Customize for each job application</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h4>Quantify Achievements</h4>
+                        <p>Use numbers to show impact</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <h4>Keywords Matter</h4>
+                        <p>Include keywords from job description</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h4>Check ATS Score</h4>
+                        <p>Ensure your CV passes ATS filters</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="dashboard-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Transcript2CV</span>
+                    </div>
+                    <p class="footer-tagline">AI-powered CV generation for academic success</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="upload.html">Create CV</a></li>
+                        <li><a href="#templates">Templates</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#guides">CV Guides</a></li>
+                        <li><a href="#examples">Examples</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#privacy">Privacy</a></li>
+                        <li><a href="#terms">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Transcript2CV. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Service</a>
+                    <a href="#cookies">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
